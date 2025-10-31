@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8"/>
+  <title>Prompt Optimizer</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 12px; width: 320px; }
+    textarea, select, input { width: 100%; box-sizing: border-box; }
+    .row { display: flex; gap: 8px; align-items: center; }
+    button { padding: 8px 12px; }
+    .muted { color: #666; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h3>Prompt Optimizer</h3>
+  <textarea id="prompt" rows="6" placeholder="Paste text to optimize..."></textarea>
+  <div class="row">
+    <select id="mode"><option>Quality</option><option>Fast</option></select>
+    <select id="goal"><option>Professional</option><option>Concise</option><option>Creative</option><option>Business tone</option></select>
+  </div>
+  <button id="opt">Optimize</button>
+  <pre id="out" class="muted"></pre>
+  <hr/>
+  <h4>Analyze</h4>
+  <button id="analyze">Analyze Current</button>
+  <pre id="analysis" class="muted"></pre>
+  <script src="popup.js"></script>
+</body>
+</html>

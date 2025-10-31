@@ -1,0 +1,17 @@
+# Copy to .env and fill values
+PORT=3000
+JWT_SECRET=change_me
+DB_PATH=./db/app.sqlite
+
+# LLMs
+GEMINI_API_KEY=
+GEMINI_MODEL=gemini-1.5-flash
+HF_API_KEY=
+HF_MODEL=microsoft/DialoGPT-medium
+LLM_TIMEOUT_MS=30000
+LLM_MAX_RETRIES=3
+USE_MOCK_LLM=false
+
+# Optional analysis service
+USE_PY_EMBEDDINGS=false
+PY_EMBEDDINGS_URL=http://localhost:8001/embeddings

@@ -1,0 +1,20 @@
+{
+  "defaultMode": "Quality",
+  "defaultGoal": "Professional",
+  "tones": [],
+  "appearance": {
+    "theme": "light",
+    "density": "comfortable"
+  },
+  "autosaveEnabled": true,
+  "showWordCount": true,
+  "notifications": {
+    "successToast": true,
+    "errorAlerts": true
+  },
+  "shortcuts": {
+    "optimize": "Ctrl+Enter",
+    "copy": "Ctrl+C",
+    "clear": "Esc"
+  }
+}
